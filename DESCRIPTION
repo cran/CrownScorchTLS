@@ -1,7 +1,7 @@
 Package: CrownScorchTLS
 Type: Package
 Title: Estimate Crown Scorch from Terrestrial LiDAR Scans
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: 
   c(
     person("Jeffery", "Cannon", email = "Jeffery.Cannon@jonesctr.org", role = c("aut","cre")),
@@ -18,9 +18,9 @@ LinkingTo: Rcpp, RcppArmadillo,RcppEigen, BH
 Suggests: knitr, rmarkdown, dplyr, Boruta
 VignetteBuilder: knitr
 NeedsCompilation: yes
-Packaged: 2026-01-18 22:43:15 UTC; Jeffery.Cannon
+Packaged: 2026-09-17 13:42:00 UTC; Jeffery.Cannon
 Author: Jeffery Cannon [aut, cre],
   Andrew Whelan [ctb]
 Maintainer: Jeffery Cannon <Jeffery.Cannon@jonesctr.org>
 Repository: CRAN
-Date/Publication: 2026-01-18 23:10:02 UTC
+Date/Publication: 2026-09-17 14:40:43 UTC
